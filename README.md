@@ -2,7 +2,7 @@
 
 New Supreme Court and federal appeals court decisions in plain English: what was decided, what it means, and what is still pending, plus a daily list of the latest opinions.
 
-- Live: https://court-decisions-tracker.pages.dev/  (Cloudflare Pages project `court-decisions-tracker`, account c52d4a99df796c54e477605f02dbfcf8)
+- Live: https://courtdecisionstracker.com/  (Cloudflare Pages project `court-decisions-tracker`, account c52d4a99df796c54e477605f02dbfcf8)
 - Owner: DRV Staffing LLC (Daniel Vahab). Cost: $0 (GitHub Actions free minutes + Cloudflare Pages free tier).
 - Updates: GitHub Actions workflow `.github/workflows/update.yml`, daily, plus a manual **Run workflow** button (Actions tab). It refreshes the data, rebuilds and redeploys. Nothing depends on any personal computer or assistant.
 

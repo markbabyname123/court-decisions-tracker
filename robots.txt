@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://court-decisions-tracker.pages.dev/sitemap.xml
+Sitemap: https://courtdecisionstracker.com/sitemap.xml
