@@ -1,0 +1,49 @@
+{
+  "publisher": "DRV Staffing LLC",
+  "contact_email": "daniel@drvstaffing.com",
+  "adsense_client": "ca-pub-XXXXXXXXXXXXXXXX",
+  "adsense_slots": {
+    "top": "",
+    "mid": "",
+    "bottom": ""
+  },
+  "legal_date": "2026-12-08",
+  "name": "Court Decisions Tracker",
+  "slug": "court-decisions-tracker",
+  "site_url": "https://court-decisions-tracker.pages.dev",
+  "ga4_id": "G-G6X3678LWD",
+  "indexnow_key": "ffe45432af46fbe3ab990a36fd374292",
+  "description": "New Supreme Court and federal appeals court decisions in plain English: what was decided, what it means, and what is still pending, plus a daily list of the latest opinions.",
+  "og_tagline": "Supreme Court and federal appeals decisions, explained in plain English",
+  "theme_color": "#14213d",
+  "favicon_text": "⚖",
+  "jsonld_type": "WebApplication",
+  "app_category": "ReferenceApplication",
+  "changefreq": "daily",
+  "about_paras": [
+    "Court Decisions Tracker explains recent Supreme Court orders and opinions and important federal appeals court rulings in plain English: what was decided, why it matters, and what is still pending, with a link to the official source on every case.",
+    "A Latest opinions list refreshes every day from the Supreme Court's own website and the Free Law Project's CourtListener feeds of federal appeals court opinions."
+  ],
+  "sources": [
+    {
+      "name": "Supreme Court of the United States, slip opinions",
+      "url": "https://www.supremecourt.gov/opinions/slipopinion/26",
+      "note": "official opinions of the Court"
+    },
+    {
+      "name": "CourtListener (Free Law Project)",
+      "url": "https://www.courtlistener.com/",
+      "note": "feeds of federal appeals court opinions (public domain)"
+    },
+    {
+      "name": "U.S. Courts of Appeals opinion pages",
+      "url": "https://www.uscourts.gov/about-federal-courts/court-website-links",
+      "note": "official circuit opinions linked from each case"
+    }
+  ],
+  "update_note": "The Latest opinions lists refresh automatically every day. The plain-English case summaries are written and reviewed by hand, and each shows its date.",
+  "disclaimer": "Summaries are plain-English explanations, not legal advice. Always read the opinion itself via the source link.",
+  "footer_note": "Sources: supremecourt.gov and CourtListener. Not legal advice.",
+  "privacy_thirdparty": "All case data is stored in the page, so your browser does not contact the courts or CourtListener when you visit. Source links open only when you press them.",
+  "data_date": "2026-12-08"
+}
